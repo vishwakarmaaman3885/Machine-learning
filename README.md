@@ -25,3 +25,9 @@ Dataset: Titanic (`Titanic-Dataset.csv`)
 ## Tech
 
 Python, Pandas, NumPy, Scikit-learn, Jupyter
+
+## Classification
+
+| Notebook | Topic |
+|---|---|
+| logistic_regression | Logistic regression implementation and evaluation |
